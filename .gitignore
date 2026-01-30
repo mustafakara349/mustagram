@@ -1,0 +1,6 @@
+# Xcode
+xcuserdata/
+xcshareddata/
+*.xcuserstate
+.DS_Store
+GoogleService-Info.plist
